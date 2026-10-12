@@ -1,0 +1,218 @@
+name: unibooker_classify
+description: "UniBooker Classify is a versatile platform that makes renting and lending items effortless. Browse furniture, electronics, tools, vehicles and more, book in a few taps, chat with owners, leave reviews, and earn by listing your own items."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.6
+  flutter_bloc: ^8.1.6
+  provider: ^6.1.2
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.0.7
+  intl_phone_field: ^3.2.0
+  syncfusion_flutter_datepicker: ^29.1.33
+  intl: ^0.20.2
+  http: ^1.3.0
+  equatable: ^2.0.5
+  bloc: ^8.1.4
+  bot_toast: ^4.0.4
+  connection_notifier: ^2.0.1
+  shimmer: ^3.0.0
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+  flutter_secure_storage: ^9.2.2
+  pull_to_refresh: ^2.0.0
+  photo_view: ^0.15.0
+  url_launcher: ^6.3.1
+  cached_network_image: ^3.2.3
+  flutter_html: any
+  flutter_inappwebview: ^6.1.5
+  lottie: any
+  google_maps_flutter: ^2.4.0
+  google_places_flutter: ^2.0.6
+  flutter_rating_bar: ^4.0.1
+  flutter_image_compress: ^2.3.0
+  file_picker: any
+  country_picker: ^2.0.26
+  firebase_auth: ^5.5.1
+  firebase_core: ^3.12.1
+  firebase_messaging: ^15.2.4
+  firebase_database: ^11.3.5
+  firebase_storage: ^12.4.4
+  permission_handler: ^11.3.1
+  onesignal_flutter: ^5.3.0
+  flutter_local_notifications: ^17.2.2
+  location: ^8.0.0
+  google_sign_in: ^6.2.1
+  app_links: ^6.3.3
+  carousel_slider: ^5.1.1
+  smooth_page_indicator: ^1.2.1
+  lucide_icons: ^0.257.0
+  sign_in_with_apple: ^6.1.1
+  signature: ^6.0.0
+  pinput: ^5.0.1
+  image_picker: ^1.0.4
+  pdf: ^3.11.3
+  path_provider: ^2.1.3
+  open_filex: ^4.3.2
+  flutter_keyboard_visibility: ^6.0.0
+  geolocator: ^13.0.1
+  geocoding: ^2.1.0
+  package_info_plus: ^8.0.0
+  device_info_plus: ^11.0.0
+  flutter_localizations:
+    sdk: flutter
+  path: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter  
+  flutter_launcher_icons: ^0.13.1
+
+
+
+
+flutter_launcher_icons:
+    android: true
+    ios: true
+    image_path: "assets/images/appLogo.png"
+flutter_lints: ^3.0.0
+
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/success.json
+    - assets/lottie/failed.json
+    - assets/json/
+    - assets/languages/
+  fonts:
+    - family: Gilroy Black
+      fonts:
+        - asset: assets/fonts/Gilroy-Black.ttf
+    - family: Gilroy Bold
+      fonts:
+        - asset: assets/fonts/Gilroy-Bold.ttf
+    - family: Gilroy Medium
+      fonts:
+        - asset: assets/fonts/Gilroy-Medium.ttf
+    - family: Gilroy Regular
+      fonts:
+        - asset: assets/fonts/Gilroy-Regular.ttf
+    - family: Gilroy Light
+      fonts:
+        - asset: assets/fonts/Gilroy-Light.ttf
+    - family: Gilroy Heavy
+      fonts:
+        - asset: assets/fonts/Gilroy-Heavy.ttf
+    - family: Gilroy ExtraBold
+      fonts:
+        - asset: assets/fonts/Gilroy-ExtraBold.ttf
+    - family:  AirBold
+      fonts:
+        - asset: assets/fonts/AirbnbCereal_W_Bd.otf
+    - family:  AirBlack
+      fonts:
+        - asset: assets/fonts/AirbnbCereal_W_Bk.otf
+    - family:  AirBlackBold
+      fonts:
+        - asset: assets/fonts/AirbnbCereal_W_Blk.otf
+    - family:  AirLight
+      fonts:
+        - asset: assets/fonts/AirbnbCereal_W_Lt.otf
+    - family:  AirMedium
+      fonts:
+        - asset: assets/fonts/AirbnbCereal_W_Md.otf
+    - family: InterMedium
+      fonts:
+        - asset: assets/fonts/Inter-Medium.ttf
+    - family: InterRegular
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+    - family: InterSemiBold
+      fonts:
+        - asset: assets/fonts/Inter-SemiBold.ttf
+    - family: InterBold
+      fonts:
+        - asset: assets/fonts/Inter-Bold.ttf
+    - family: InterExtraBold
+      fonts:
+        - asset: assets/fonts/Inter-ExtraBold.ttf
+    - family: InterExtraLight
+      fonts:
+        - asset: assets/fonts/Inter-ExtraLight.ttf
+    - family: InterLight
+      fonts:
+        - asset: assets/fonts/Inter-Light.ttf
+    - family: InterBlack
+      fonts:
+        - asset: assets/fonts/Inter-Black.ttf
+    - family: InterThin
+      fonts:
+        - asset: assets/fonts/Inter-Thin.ttf
+    - family: Poppins Regular
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+    - family: Poppins Medium
+      fonts:
+        - asset: assets/fonts/Poppins-Medium.ttf
+    - family: Poppins SemiBold
+      fonts:
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+    - family: Poppins Bold
+      fonts:
+        - asset: assets/fonts/Poppins-Bold.ttf
+    - family: OpenSans Bold
+      fonts:
+        - asset: assets/fonts/OpenSans-Bold.ttf
+    - family: OpenSans Regular
+      fonts:
+        - asset: assets/fonts/OpenSans-Regular.ttf
+    - family: OpenSans SemiBold
+      fonts:
+        - asset: assets/fonts/OpenSans-Semibold.ttf
+    - family: PlusJakartaSans Regular
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+    - family: PlusJakartaSans Medium
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+    - family: PlusJakartaSans SemiBold
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+    - family: PlusJakartaSans Bold
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+
+    - family: Roboto Regular
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+    - family: Roboto Medium
+      fonts:
+        - asset: assets/fonts/Roboto-Medium.ttf
+    - family: Roboto SemiBold
+      fonts:
+        - asset: assets/fonts/Roboto-SemiBold.ttf
+    - family: Roboto Bold
+      fonts:
+        - asset: assets/fonts/Roboto-Bold.ttf

@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.Unibooker Classify.app",
+      "sha256_cert_fingerprints": [
+        "10:05:FC:26:5D:6E:3C:83:14:7C:A5:0D:78:43:CA:A6:B6:4B:1F:C9:20:03:DC:8D:AF:45:23:BE:40:08:01:EE"
+      ]
+    }
+  }
+]
